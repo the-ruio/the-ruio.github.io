@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧姜一极_东方辛辣调味品牌_欧姜一极酱料与餐饮供应</title>
+<meta name="description" content="欧姜一极是专注东方辛辣风味的调味品牌，提供姜辣酱、复合调味粉与餐饮定制方案，覆盖研发、品控与全国配送服务。">
+<meta name="keywords" content="欧姜一极,欧姜一极品牌,姜辣酱,复合调味,餐饮供应">
+<meta name="author" content="欧姜一极">
+<meta property="og:title" content="欧姜一极_东方辛辣调味品牌_欧姜一极酱料与餐饮供应">
+<meta property="og:description" content="欧姜一极专注姜辣复合风味，提供姜辣酱、调味粉与餐饮定制调味解决方案。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#b03a2e;
+  --brand-dark:#7e2820;
+  --brand-light:#e8b4a8;
+  --accent:#d99a2b;
+  --ink:#22272b;
+  --ink-soft:#4d565c;
+  --line:#e2d9d3;
+  --bg:#fbf8f6;
+  --panel:#ffffff;
+  --shadow:0 10px 28px rgba(34,39,43,.09);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,246,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.06em;color:var(--brand-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--panel);
+  border-radius:10px;padding:.4rem .7rem;color:var(--ink);
+}
+.main-nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+.main-nav a{padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand);border-color:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(circle at 80% 10%,#f6ddd4 0%,transparent 45%),linear-gradient(120deg,#fff6f2,#f3e6de);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.6rem 0 3.2rem;
+}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);max-width:44ch;margin:0 0 1.6rem}
+.badge{
+  display:inline-block;background:#fff;border:1px solid var(--brand-light);color:var(--brand-dark);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;font-weight:600;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.72rem 1.4rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-tag{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:12px;
+  padding:.6rem .9rem;font-size:.82rem;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+
+/* strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem}
+.section-head p{margin:0;color:var(--ink-soft);max-width:70ch}
+
+/* feature grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{margin:.6rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:#fbeee9;color:var(--brand);font-weight:800;font-size:1rem;
+}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+}
+.search-box input{border:0;background:transparent;outline:none;flex:1;font-size:.95rem;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.product{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.product:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.product img{aspect-ratio:16/10;object-fit:cover}
+.product-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product-body h3{margin:0;font-size:1.02rem}
+.product-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.tagline{font-size:.78rem;color:var(--brand);font-weight:600;letter-spacing:.03em}
+.product-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.4rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;display:inline-flex;gap:.35rem;align-items:center;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:#fbeee9;border-color:var(--brand-light);color:var(--brand-dark)}
+.fav-btn.saved{background:#fff4dd;border-color:#e9c57d;color:#8a5a08}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-weight:800;color:var(--brand-light);font-size:1.5rem;display:block;margin-bottom:.4rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* story */
+.story{background:linear-gradient(180deg,#fff,#f8efea);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story-inner{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.story-inner img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:3/2;object-fit:cover}
+.story h2{font-size:clamp(1.3rem,2.5vw,1.8rem);margin:0 0 .8rem}
+.story p{color:var(--ink-soft);margin:0 0 .9rem}
+
+/* news */
+.news-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:flex;flex-direction:column;gap:.5rem}
+.news time{font-size:.8rem;color:var(--brand);letter-spacing:.03em}
+.news h3{margin:0;font-size:1rem}
+.news p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.readmore{border:0;background:none;color:var(--brand);font-size:.85rem;font-weight:600;padding:0;text-align:left}
+.readmore:hover{text-decoration:underline}
+.news-extra{font-size:.9rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.5rem;display:none}
+.news.open .news-extra{display:block}
+
+/* faq */
+.faq{max-width:820px}
+.faq-item{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:600;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .2s;color:var(--brand)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* contact */
+.contact{background:#2b2422;color:#f4ece8}
+.contact h2{color:#fff}
+.contact .section-head p{color:#c9bcb6}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.contact-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:var(--radius);padding:1.2rem}
+.contact-card h3{margin:0 0 .4rem;font-size:1rem;color:#fff}
+.contact-card p{margin:0;font-size:.9rem;color:#c9bcb6}
+
+/* footer */
+.site-footer{background:#1d1817;color:#b9ada8;padding:2.2rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;margin:0 0 .6rem;font-size:.95rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.util-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.util-btn{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#e8dedb;
+  border-radius:999px;padding:.4rem .95rem;font-size:.82rem;transition:.2s;
+}
+.util-btn:hover{background:rgba(255,255,255,.16);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2b2422;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  opacity:0;pointer-events:none;transition:.25s;z-index:99;font-size:.9rem;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .product-grid,.news-list,.grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .story-inner{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:.6rem 0}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:0 4%}
+  .main-nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .product-grid,.news-list,.grid-3,.grid-4,.process{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="欧姜一极 首页">
+      <span class="logo-mark">欧</span>欧姜一极
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">品牌优势</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">东方辛辣风味 · 姜辣复合调味</span>
+        <h1>欧姜一极：把<span>姜的辛香</span>做到恰到好处</h1>
+        <p class="lead">欧姜一极专注于姜辣风味的复合调味研发，以生姜、辣椒与香辛料的层次配比，为家庭厨房与餐饮门店提供稳定可复制的辣味解决方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览产品系列</a>
+          <a class="btn btn-ghost" href="#contact">获取样品咨询</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=70" alt="欧姜一极姜辣酱原料与香辛料展示" loading="eager">
+        <figcaption class="hero-tag">姜辣酱 · 复合调味粉 · 餐饮定制</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>12年</b><span>风味研发经验</span></div>
+        <div class="stat"><b>26款</b><span>在售调味单品</span></div>
+        <div class="stat"><b>1800+</b><span>合作餐饮门店</span></div>
+        <div class="stat"><b>96小时</b><span>发货响应时效</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>为什么选择欧姜一极</h2>
+        <p>欧姜一极从原料溯源到成品复配形成完整链路，让每一瓶姜辣酱、每一袋复合调味料都保持稳定的辣度曲线与姜香表现。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon">姜</div>
+          <h3>原料可溯源</h3>
+          <p>生姜与辣椒均来自固定合作产区，采收批次留样记录，欧姜一极的原料台账可对应到具体垛号。</p>
+        </article>
+        <article class="card">
+          <div class="icon">辣</div>
+          <h3>辣度可分级</h3>
+          <p>以辛香强度划分适合不同菜系的辣度区间，帮助门店在菜单迭代时快速匹配欧姜一极的配方组合。</p>
+        </article>
+        <article class="card">
+          <div class="icon">稳</div>
+          <h3>批次稳定性</h3>
+          <p>通过风味标准样对照检验，欧姜一极出厂前完成色泽、香气、辣感三项比对，减少跨批次波动。</p>
+        </article>
+        <article class="card">
+          <div class="icon">配</div>
+          <h3>餐饮定制服务</h3>
+          <p>支持按菜品方向调整姜比例与油润度，欧姜一极为连锁客户提供小样试制与放大生产衔接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>欧姜一极产品系列</h2>
+        <p>按风味方向与使用场景划分，下方支持关键词搜索与标签筛选，点击右侧按钮可查看热度与收藏状态。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索姜辣酱、调味粉、餐饮定制……" aria-label="搜索欧姜一极产品">
+        </label>
+        <div class="chips" id="filterChips">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="sauce">姜辣酱</button>
+          <button class="chip" data-filter="powder">复合调味粉</button>
+          <button class="chip" data-filter="oil">风味红油</button>
+          <button class="chip" data-filter="catering">餐饮定制</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-cat="sauce" data-keywords="姜辣酱 鲜姜 拌面 火锅">
+          <img src="https://images.unsplash.com/photo-1472476443507-c7a5948772fc?auto=format&fit=crop&w=700&q=70" alt="欧姜一极鲜姜辣酱瓶装产品">
+          <div class="product-body">
+            <span class="tagline">姜辣酱系列</span>
+            <h3>鲜姜辣酱 · 原味</h3>
+            <p>生姜粒与辣椒碎复合出香，适合拌面、蘸料与火锅蘸碟，欧姜一极的基础款配方，入口先姜后辣。</p>
+            <div class="product-foot">
+              <button class="like-btn" data-count="128">♡ 128</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="sauce" data-keywords="姜辣酱 蒜香 炒菜">
+          <img src="https://images.unsplash.com/photo-1528750955921-b8f2f1f791f8?auto=format&fit=crop&w=700&q=70" alt="欧姜一极蒜香姜辣酱佐餐场景">
+          <div class="product-body">
+            <span class="tagline">姜辣酱系列</span>
+            <h3>蒜香姜辣酱 · 中辣</h3>
+            <p>蒜末与姜蓉同炒后封油，辣感更圆润，适合快炒青菜与蒸鱼调味，是欧姜一极复购率较高的单品。</p>
+            <div class="product-foot">
+              <button class="like-btn" data-count="96">♡ 96</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="powder" data-keywords="复合调味粉 腌料 烧烤">
+          <img src="https://images.unsplash.com/photo-1599909533146-0a23dfe9b4a3?auto=format&fit=crop&w=700&q=70" alt="欧姜一极复合调味粉与香辛料粉体">
+          <div class="product-body">
+            <span class="tagline">复合调味粉</span>
+            <h3>姜香复合调味粉</h3>
+            <p>用于腌制、撒料与汤底提味，粉末流动性好、易分散，欧姜一极按餐饮出品节奏设计了速溶配方。</p>
+            <div class="product-foot">
+              <button class="like-btn" data-count="74">♡ 74</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="oil" data-keywords="风味红油 凉菜 拌菜">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="欧姜一极风味红油淋制凉菜特写">
+          <div class="product-body">
+            <span class="tagline">风味红油</span>
+            <h3>姜辣风味红油</h3>
+            <p>以菜籽油低温浸提姜与辣椒，油色清亮、香气上扬，适合凉菜、拌面与抄手蘸汁，欧姜一极推荐冷用。</p>
+            <div class="product-foot">
+              <button class="like-btn" data-count="152">♡ 152</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="powder" data-keywords="复合调味粉 汤底 卤味">
+          <img src="https://images.unsplash.com/photo-1533759232900-6a9d1e1c4e2f?auto=format&fit=crop&w=700&q=70" alt="欧姜一极汤底调味粉与卤味料包">
+          <div class="product-body">
+            <span class="tagline">复合调味粉</span>
+            <h3>姜辣汤底调味料</h3>
+            <p>面向粉面馆与卤味档口，加水即得稳定汤色与辛香底味，欧姜一极提供大包装与分装两种规格。</p>
+            <div class="product-foot">
+              <button class="like-btn" data-count="61">♡ 61</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="catering" data-keywords="餐饮定制 连锁 中央厨房">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=70" alt="欧姜一极餐饮定制调味方案与小样试制">
+          <div class="product-body">
+            <span class="tagline">餐饮定制</span>
+            <h3>连锁门店定制方案</h3>
+            <p>按菜单结构与出品标准调整辛香层次，欧姜一极提供小样试制、盲测评估与批量交付的全流程支持。</p>
+            <div class="product-foot">
+              <button class="like-btn" data-count="89">♡ 89</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>从原料到餐桌的四个环节</h2>
+        <p>欧姜一极以流程化方式管理风味，把研发、试制、检验与交付拆解为可复核的步骤，减少沟通损耗。</p>
+      </div>
+      <div class="process">
+        <article class="step">
+          <h3>原料筛选</h3>
+          <p>按含水率、色泽与辛香强度分级，生姜与辣椒按批次留样，确保欧姜一极的原料一致性。</p>
+        </article>
+        <article class="step">
+          <h3>风味复配</h3>
+          <p>研发人员围绕菜系需求调整配比，形成可对比的标准小样，明确辣度与姜香的前中后段表现。</p>
+        </article>
+        <article class="step">
+          <h3>检验对照</h3>
+          <p>成品与标准样进行色泽、香气与辣感比对，欧姜一极对波动项做记录并反馈至下一批次。</p>
+        </article>
+        <article class="step">
+          <h3>包装交付</h3>
+          <p>按门店用量设计规格，提供仓储建议与补货节奏提醒，保障餐饮高峰期的稳定供应。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="story">
+    <div class="wrap story-inner">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=70" alt="欧姜一极研发厨房中的姜辣风味配比测试" loading="lazy">
+      </figure>
+      <div>
+        <h2>欧姜一极的品牌故事</h2>
+        <p>欧姜一极最初来自一间小型的调味实验室。团队在反复测试中发现，姜的辛香如果处理得当，能为辣味提供更干净的后段支撑，于是把它作为品牌的核心方向。</p>
+        <p>围绕这一判断，欧姜一极持续打磨姜辣酱的颗粒感、红油的浸提温度以及调味粉的分散速度，让同一配方在不同厨房条件下都能呈现接近的表现。</p>
+        <p>如今，欧姜一极的服务对象既包括家庭用户，也包括连锁餐饮与中央厨房。我们更希望被记住的不是具体的某一种味道，而是那份可以复制的稳定与清晰。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>品牌动态与风味观察</h2>
+        <p>关于欧姜一极的研发进展、门店案例与行业观察，点击“展开全文”可查看更多内容。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>欧姜一极发布冬季姜辣汤底配方</h3>
+          <p>面向粉面与火锅赛道，新配方强化了姜香的前段释放，适配低温时段的出品需求。</p>
+          <button class="readmore" type="button">展开全文</button>
+          <div class="news-extra">该配方在测试中调整了姜与辣椒的投放顺序，使汤底在持续加热下仍能保持辛香稳定，欧姜一极已为部分门店提供小样。</div>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-27">2026年10月27日</time>
+          <h3>连锁门店如何用姜辣酱稳定出品</h3>
+          <p>欧姜一极整理了门店出餐节奏与调味分装的对应关系，帮助后厨减少临场判断。</p>
+          <button class="readmore" type="button">展开全文</button>
+          <div class="news-extra">从预制分装到出餐复热，每个环节的用量标准都会影响最终风味表现，欧姜一极建议以可视化的克重勺作为基础工具。</div>
+        </article>
+        <article class="news">
+          <time datetime="2026-09-30">2026年9月30日</time>
+          <h3>姜辣风味的辣度分级方法解析</h3>
+          <p>欧姜一极以辛香强度与后段留存为两个维度，建立了内部使用的辣度描述方式。</p>
+          <button class="readmore" type="button">展开全文</button>
+          <div class="news-extra">分级不以单一指标判断，而关注入口感、中段辣度与回味长度，帮助门店在菜单设计时更准确地说明风味特征。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>欧姜一极常见问题</h2>
+        <p>关于产品规格、合作方式与配送信息的集中解答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button">欧姜一极是否支持餐饮门店定制配方？<span class="arrow">▾</span></button>
+          <div class="faq-a">支持。合作门店可提供菜品方向与出品标准，欧姜一极会安排小样试制，并在确认风味后进行批量生产。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">姜辣酱与风味红油在使用上有何区别？<span class="arrow">▾</span></button>
+          <div class="faq-a">姜辣酱偏向带颗粒的佐餐与拌料用途，风味红油更适合冷用与淋汁，欧姜一极建议按菜品温度与出品形态选择。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">产品保质期与储存条件是什么？<span class="arrow">▾</span></button>
+          <div class="faq-a">不同系列的保质期存在差异，通常建议阴凉避光保存，开封后按包装提示冷藏并尽快用完。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何申请样品与报价？<span class="arrow">▾</span></button>
+          <div class="faq-a">可通过本页联系方式提交需求，欧姜一极会根据门店规模与风味方向推荐相应系列并提供报价信息。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>与欧姜一极取得联系</h2>
+        <p>无论是个体门店还是连锁客户，都可以从一次风味沟通开始。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>业务咨询</h3>
+          <p>工作日 09:00–18:00 响应，提供产品规格与餐饮定制方案说明。</p>
+        </div>
+        <div class="contact-card">
+          <h3>样品申请</h3>
+          <p>填写门店类型与目标菜品方向，欧姜一极将匹配对应系列的试用装。</p>
+        </div>
+        <div class="contact-card">
+          <h3>区域配送</h3>
+          <p>支持多仓协同发货，常规订单在确认后按约定时效安排出库。</p>
+        </div>
+      </div>
+      <div class="util-bar">
+        <button class="util-btn" id="copyLink">复制页面链接</button>
+        <button class="util-btn" id="shareBtn">分享给同事</button>
+        <button class="util-btn" id="reportBtn">反馈建议</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>欧姜一极</h4>
+        <p>欧姜一极专注东方辛辣风味，提供姜辣酱、复合调味粉与风味红油等产品，服务家庭厨房与餐饮门店。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">品牌优势</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>欧姜一极品牌官网</li>
+          <li>姜辣酱 · 复合调味</li>
+          <li>餐饮调味定制</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 欧姜一极 保留所有权利</span>
+      <span>东方辛辣风味 · 稳定可复制</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"欧姜一极",
+  "description":"欧姜一极是专注东方辛辣风味的调味品牌，提供姜辣酱、复合调味粉与餐饮定制方案。",
+  "url":"https://www.oujiangyiji.example/",
+  "areaServed":"中国",
+  "knowsAbout":["姜辣酱","复合调味","餐饮调味定制","风味红油"]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.getElementById('filterChips');
+  var products=Array.prototype.slice.call(document.querySelectorAll('#productGrid .product'));
+  var grid=document.getElementById('productGrid');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    products.forEach(function(p){
+      var cat=p.getAttribute('data-cat');
+      var text=(p.getAttribute('data-keywords')+' '+p.textContent).toLowerCase();
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchQ=(q===''||text.indexOf(q)>-1);
+      if(matchCat&&matchQ){p.style.display='';shown++;}
+      else{p.style.display='none';}
+    });
+    var empty=grid.querySelector('.empty');
+    if(shown===0){
+      if(!empty){
+        empty=document.createElement('p');
+        empty.className='empty';
+        empty.textContent='没有找到匹配的产品，试试更换关键词或标签。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){empty.remove();}
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    currentFilter=btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  /* 点赞与收藏 */
+  products.forEach(function(p){
+    var likeBtn=p.querySelector('.like-btn');
+    likeBtn.addEventListener('click',function(){
+      var liked=likeBtn.classList.toggle('liked');
+      var count=parseInt(likeBtn.getAttribute('data-count'),10);
+      count=liked?count+1:count-1;
+      likeBtn.setAttribute('data-count',count);
+      likeBtn.textContent=(liked?'♥ ':'♡ ')+count;
+    });
+    var favBtn=p.querySelector('.fav-btn');
+    favBtn.addEventListener('click',function(){
+      var saved=favBtn.classList.toggle('saved');
+      favBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+    });
+  });
+
+  /* 新闻展开 */
+  document.querySelectorAll('.readmore').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.news');
+      var open=item.classList.toggle('open');
+      btn.textContent=open?'收起':'展开全文';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      btn.closest('.faq-item').classList.toggle('open');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');});
+    }else{
+      showToast('已复制页面链接：'+url);
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示，可发送给同事查看欧姜一极页面');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('感谢反馈，我们会在两个工作日内查看建议');
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}
+    else{topBtn.classList.remove('show');}
+  });
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
